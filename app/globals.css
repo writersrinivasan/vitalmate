@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+/*
+  Theme + validated data-viz palette (from the dataviz skill reference palette).
+  Light is default; dark steps are the same hues re-stepped for the dark surface.
+*/
+:root {
+  color-scheme: light;
+
+  --page: #f9f9f9;
+  --surface: #ffffff;
+  --text-primary: #191919;
+  --text-secondary: #666666;
+  --gridline: #e7e7e7;
+  --baseline: #c2c2c2;
+  --border: rgba(11, 11, 11, 0.1);
+
+  /* metric hues */
+  --sleep: #257de0; /* blue  */
+  --steps: #f47230; /* orange */
+  --water: #00b894; /* aqua  */
+  --mood: #6a4ce2; /* violet */
+
+  /* status */
+  --critical: #dc3c3d;
+  --good: #0aac23;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+
+    --page: #0b0b0b;
+    --surface: #191919;
+    --text-primary: #efefef;
+    --text-secondary: #9c9c9c;
+    --gridline: #303030;
+    --baseline: #474747;
+    --border: rgba(255, 255, 255, 0.1);
+
+    --sleep: #338ced;
+    --steps: #e76624;
+    --water: #00a888;
+    --mood: #9887ef;
+
+    --critical: #eb6263;
+    --good: #0aac23;
+  }
+}
+
+html,
+body {
+  background: var(--page);
+  color: var(--text-primary);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
